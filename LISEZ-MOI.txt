@@ -1,0 +1,12 @@
+ATELIER DES GRAPHES PONDÉRÉS
+Auteur : Cybor Kalema Daniel Jonathan
+
+Décompresser le projet. Dans NetBeans 8.0.2 avec JDK 8, ouvrir AtelierGraphes puis lancer avec F6. Le pilote JDBC est inclus. Le dessin et le calcul fonctionnent hors connexion.
+
+Créer une matrice de cinq sommets. La ligne indique le départ et la colonne indique l’arrivée. La case Graphe orienté verrouille la diagonale. Décochée, elle autorise les boucles orange. Chaque sens reste indépendant.
+Choisir 1 pour A vers B, B vers D, B vers C et D vers E. Dans la colonne Poids, double-cliquer et saisir respectivement 3, 4, 2 et 5 en se repérant au nom de chaque arc. Valider avec Entrée. Remettre une case à 0 retire l’arc et son poids.
+Visualiser dessine les arcs pondérés. Choisir A et E puis Calculer. Bellman-Ford trouve A → B → D → E de coût 3 + 4 + 5 = 12. Les poids décimaux acceptent le point et la virgule. Un cycle négatif accessible qui mène à la destination empêche de trouver un minimum.
+
+Pour enregistrer, démarrer Apache et MySQL dans XAMPP, ouvrir phpMyAdmin puis importer schema.sql même si la base existe déjà. Le script MariaDB ajoute les colonnes poids et verrou_boucles. Cliquer sur Sauvegarder dans MySQL et saisir les identifiants locaux. Chaque sauvegarde ajoute une ligne dans tp_graphe.graphes.
+
+Atelier.java gère les événements Swing et JDBC. Dessin.java trace les flèches et les poids. Parcours.java calcule le chemin et les coûts cumulés.

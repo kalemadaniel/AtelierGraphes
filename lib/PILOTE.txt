@@ -1,0 +1,1 @@
+Pilote fourni avec NetBeans 8.0.2 : MySQL Connector/J 5.1.23.
